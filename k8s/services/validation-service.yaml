@@ -1,0 +1,15 @@
+# k8s/services/validation-service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: validation-service
+  namespace: reimbursement-system
+spec:
+  selector:
+    app: validation-service
+  ports:
+  - port: 3001
+    targetPort: 3001
+  type: ClusterIP
+
+---

@@ -1,8 +1,8 @@
-import unittest
 
-class MyTestCase(unittest.TestCase):
-    def test_something(self):
-        self.assertEqual(True, False)  # add assertion here
+"""
+config/__init__.py
+Initialize Celery app
+"""
+from .celery import app as celery_app
 
-if __name__ == '__main__':
-    unittest.main()
+__all__ = ('celery_app',)
