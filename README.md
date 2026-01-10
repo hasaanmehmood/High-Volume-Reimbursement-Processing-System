@@ -669,9 +669,7 @@ EMP002,Jane Smith,jane@example.com,HR,TRAVEL,1500.00,USD,2024-01-10,Conference t
 | Receipt Required | For amounts over $50 |
 | Future Dates | Not allowed |
 
-## 🤝 Contributing
 
-See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for guidelines.
 
 ## 📄 License
 
@@ -681,10 +679,10 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file.
 
 For issues and questions:
 - Create an issue on GitHub
-- Email: support@example.com
+- Email: reachhasaan@gmail.com
 - Slack: #reimbursement-system
 
-## 🗺️ Roadmap
+## 🗺️ Roadmap Future
 
 - [ ] Email notifications
 - [ ] Approval workflows
