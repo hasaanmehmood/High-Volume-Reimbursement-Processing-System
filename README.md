@@ -669,7 +669,9 @@ EMP002,Jane Smith,jane@example.com,HR,TRAVEL,1500.00,USD,2024-01-10,Conference t
 | Receipt Required | For amounts over $50 |
 | Future Dates | Not allowed |
 
+## 📄 Version
 
+V 1.0.0
 
 ## 📄 License
 
