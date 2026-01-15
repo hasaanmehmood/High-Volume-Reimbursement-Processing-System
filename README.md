@@ -694,3 +694,33 @@ For issues and questions:
 - [ ] OCR for receipt scanning
 - [ ] Integration with payroll systems
 - [ ] Blockchain audit trail
+
+## Fix/Troubleshoot
+
+Option 1: Install make on Windows (Recommended if you want minimal changes)
+Using Chocolatey (fastest)
+```bash
+choco install make
+```
+
+Restart PyCharm after installation.
+
+Verify:
+```bash
+make --version
+```
+Using MSYS2 (more complete Unix tooling)
+
+Install MSYS2
+
+Open MSYS2 MinGW64
+
+Run:
+```bash
+pacman -S make
+```
+
+Then add MSYS2 bin to PATH, e.g.:
+```bash
+C:\msys64\mingw64\bin
+```
