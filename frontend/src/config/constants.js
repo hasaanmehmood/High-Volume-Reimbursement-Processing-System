@@ -1,0 +1,41 @@
+export const API_CONFIG = {
+  BASE_URL: process.env.REACT_APP_API_URL || 'http://localhost:8000',
+  TIMEOUT: 30000,
+  RETRY_ATTEMPTS: 3,
+};
+
+export const FILE_UPLOAD = {
+  MAX_SIZE: 100 * 1024 * 1024, // 100MB
+  ALLOWED_TYPES: ['.csv'],
+  CHUNK_SIZE: 1024 * 1024, // 1MB chunks
+};
+
+export const PAGINATION = {
+  DEFAULT_PAGE_SIZE: 50,
+  PAGE_SIZE_OPTIONS: [25, 50, 100, 200],
+};
+
+export const POLLING = {
+  INTERVAL: 5000, // 5 seconds
+  MAX_ATTEMPTS: 60, // 5 minutes max
+};
+
+export const STATUS = {
+  BATCH: {
+    PENDING: 'PENDING',
+    PROCESSING: 'PROCESSING',
+    VALIDATING: 'VALIDATING',
+    COMPLETED: 'COMPLETED',
+    FAILED: 'FAILED',
+    PARTIALLY_COMPLETED: 'PARTIALLY_COMPLETED',
+  },
+  RECORD: {
+    PENDING: 'PENDING',
+    VALIDATING: 'VALIDATING',
+    VALID: 'VALID',
+    INVALID: 'INVALID',
+    APPROVED: 'APPROVED',
+    REJECTED: 'REJECTED',
+    PAID: 'PAID',
+  },
+};

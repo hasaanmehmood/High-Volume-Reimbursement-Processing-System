@@ -1,46 +1,27 @@
-"""
-config/urls.py
-Main URL configuration
-"""
+# config/urls.py
+# Minimal URLs for initial setup
+
 from django.contrib import admin
-from django.urls import path, include
-from django.conf import settings
-from django.conf.urls.static import static
-from rest_framework.routers import DefaultRouter
-from rest_framework_simplejwt.views import TokenObtainPairView, TokenRefreshView
+from django.urls import path
+from django.http import JsonResponse
 
-from apps.reimbursements.views import (
-    UploadBatchViewSet,
-    ReimbursementRecordViewSet,
-    DashboardViewSet,
-    ExportJobViewSet,
-    ValidationRuleViewSet,
-)
+def health_check(request):
+    return JsonResponse({
+        'status': 'healthy',
+        'message': 'CNX Reimbursement Backend is running!'
+    })
 
-# Create router for ViewSets
-router = DefaultRouter()
-router.register(r'batches', UploadBatchViewSet, basename='batch')
-router.register(r'records', ReimbursementRecordViewSet, basename='record')
-router.register(r'dashboard', DashboardViewSet, basename='dashboard')
-router.register(r'export', ExportJobViewSet, basename='export')
-router.register(r'validation-rules', ValidationRuleViewSet, basename='validation-rule')
+def dashboard_stats(request):
+    return JsonResponse({
+        'total_batches': 0,
+        'pending_approval': 0,
+        'approved_records': 0,
+        'total_amount_approved': 0,
+        'total_amount_paid': 0
+    })
 
 urlpatterns = [
-    # Admin
-    path('admin/', admin.site.admin_view),
-
-    # Authentication
-    path('api/auth/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
-    path('api/auth/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
-
-    # API endpoints
-    path('api/reimbursements/', include(router.urls)),
-
-    # Health check
-    path('api/health/', include('apps.reimbursements.urls.health')),
+    path('admin/', admin.site.urls),
+    path('api/health/', health_check, name='health'),
+    path('api/reimbursements/dashboard/stats/', dashboard_stats, name='dashboard_stats'),
 ]
-
-# Serve media files in development
-if settings.DEBUG:
-    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
-    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

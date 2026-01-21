@@ -5,80 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9ad2516d-6630-4a8c-bf48-55a5cf028fc7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.github/workflows/ci.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/load/spike_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/load/stress_test.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.github" beforeDir="false" afterPath="$PROJECT_DIR$/tests/load/locustfile.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/High-Volume-Reimbursement-Processing-System.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/High-Volume-Reimbursement-Processing-System.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/App.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/ErrorBoundary.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/config/constants.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/contexts/AuthContext.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/hooks/useApi.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/services/api.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/utils/helpers.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/ci.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/ci.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/Makefile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/apps.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/apps.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/management/commands/generate_sample_csv.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/management/commands/generate_sample_csv.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/management/commands/seed_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/management/commands/seed_data.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/management/commands/wait_for_db.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/management/commands/wait_for_db.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/middleware.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/middleware.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/pagination.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/pagination.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/permissions.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/permissions.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/serializers.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/serializers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/services/export_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/services/export_service.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/services/file_processor.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/services/file_processor.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/signals.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/signals.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/tasks.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/tasks.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/tests/test_models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/tests/test_models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/urls/health.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/urls/health.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/utils.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/validators.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/validators.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/apps/reimbursements/views/health.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/apps/reimbursements/views/health.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/config/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/config/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/config/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/config/asgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/config/celery.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/config/celery.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/core/config/settings/base.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/config/settings/base.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/core/config/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/config/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/config/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/config/wsgi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/manage.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/manage.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/requirements/base.txt" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/requirements/base.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/requirements/development.txt" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/requirements/development.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/requirements/production.txt" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/requirements/production.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/.env.example" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/controllers/Validation-Controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/controllers/Validation-Controller.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/middleware/errorHandler.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/middleware/errorHandler.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/middleware/rateLimiter.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/middleware/rateLimiter.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/middleware/requestLogger.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/middleware/requestLogger.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/rules/RulesEngine.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/rules/RulesEngine.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/services/ValidationService.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/services/ValidationService.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/tests/rules.test.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/tests/rules.test.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/src/utils/logger.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/src/utils/logger.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/validation-service/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/backend/validation-service/tsconfig.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker/docker-compose.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker/nginx/nginx.conf" beforeDir="false" afterPath="$PROJECT_DIR$/docker/nginx/nginx.conf" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker/scripts/init-db.sh" beforeDir="false" afterPath="$PROJECT_DIR$/docker/scripts/init-db.sh" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/nginx.conf" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/nginx.conf" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/public/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/public/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/BatchList.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BatchList.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/RecordTable.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/RecordTable.jsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/configmap.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/configmap.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/deployments/backend-deployment.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/deployments/backend-deployment.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/deployments/celery-worker-deployment.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/deployments/celery-worker-deployment.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/deployments/validation-service-deployment" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/deployments/validation-service-deployment" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/hpa/backend-hpa.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/hpa/backend-hpa.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/ingress/ingress.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/ingress/ingress.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/namespace.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/namespace.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/pvc/media-pvc.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/pvc/media-pvc.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/secrets.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/secrets.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/services/backend-service.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/services/backend-service.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/k8s/services/validation-service.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/services/validation-service.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -96,18 +37,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "hasaanmehmood"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;hasaanmehmood&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/hasaanmehmood/High-Volume-Reimbursement-Processing-System.git",
-    "accountId": "b271af34-1e13-49f2-9556-4f7caa13461e"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/hasaanmehmood/High-Volume-Reimbursement-Processing-System.git&quot;,
+    &quot;accountId&quot;: &quot;b271af34-1e13-49f2-9556-4f7caa13461e&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2
 }</component>
@@ -116,21 +57,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Makefile Target.dev.executor&quot;: &quot;Run&quot;,
+    &quot;Makefile Target.up.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\user\PycharmProjects\High-Volume-Reimbursement-Processing-System\.github" />
       <recent name="C:\Users\user\PycharmProjects\High-Volume-Reimbursement-Processing-System\backend\core\apps\reimbursements" />
       <recent name="C:\Users\user\PycharmProjects\High-Volume-Reimbursement-Processing-System\backend\core\apps" />
     </key>
+  </component>
+  <component name="RunManager" selected="Makefile Target.dev">
+    <configuration name="dev" type="MAKEFILE_TARGET_RUN_CONFIGURATION" factoryName="Makefile" temporary="true">
+      <makefile filename="$PROJECT_DIR$/Makefile" target="dev" workingDirectory="" arguments="">
+        <envs />
+      </makefile>
+      <method v="2" />
+    </configuration>
+    <configuration name="up" type="MAKEFILE_TARGET_RUN_CONFIGURATION" factoryName="Makefile" temporary="true">
+      <makefile filename="$PROJECT_DIR$/Makefile" target="up" workingDirectory="" arguments="">
+        <envs />
+      </makefile>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Makefile Target.dev" />
+        <item itemvalue="Makefile Target.up" />
+        <item itemvalue="Makefile Target.up" />
+        <item itemvalue="Makefile Target.up" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -148,5 +113,16 @@
       <updated>1767093852339</updated>
     </task>
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

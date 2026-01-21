@@ -1,13 +1,12 @@
-// frontend/package.json
 {
-  "name": "reimbursement-frontend",
+  "name": "cnx-reimbursement-frontend",
   "version": "1.0.0",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "lucide-react": "^0.263.1",
-    "axios": "^1.6.2"
+    "react-scripts": "5.0.1",
+    "lucide-react": "^0.263.1"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -15,17 +14,22 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
+  "proxy": "http://localhost:8000",
   "eslintConfig": {
-    "extends": ["react-app"]
+    "extends": [
+      "react-app"
+    ]
   },
   "browserslist": {
-    "production": [">0.2%", "not dead", "not op_mini all"],
-    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
-  },
-  "devDependencies": {
-    "react-scripts": "5.0.1",
-    "tailwindcss": "^3.3.6",
-    "@types/react": "^18.2.42",
-    "@types/react-dom": "^18.2.17"
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
   }
 }
